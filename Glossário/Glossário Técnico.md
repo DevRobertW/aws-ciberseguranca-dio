@@ -67,3 +67,61 @@ Definições dos termos técnicos utilizados ao longo das aulas do bootcamp.
 - **Variável de ambiente:** Parâmetro global/de sessão do sistema ou shell (ex.: `HISTTIMEFORMAT`), configurado com `export`.
 - **`vi`:** Editor de texto tradicional do Linux com modo de navegação (`Esc`), modo de inserção (`i`) e comandos (`:wq`).
 - **VirtualBox:** Software de virtualização usado para criar e executar máquinas virtuais localmente.
+
+## Módulo 03 — Cibersegurança, Redes e Anonimato
+- **ABNT2:** Padrão brasileiro de layout de teclado.
+- **Alocação Dinâmica (*Dynamically Allocated*):** Modo de disco virtual que cresce sob demanda até o limite configurado, sem ocupar o espaço total imediatamente.
+- **Backup:** Cópia redundante de dados para recuperação após falhas, perdas ou ataques.
+- **Black Box Testing / Recon:** Teste de invasão sem conhecimento prévio do alvo, iniciando pelo reconhecimento (*recon*).
+- **Black Hat / White Hat / Grey Hat:** Classificação de hackers conforme legalidade e consentimento (malicioso/ilegal, ético autorizado por contrato, ou intermediário sem autorização prévia).
+- **Broadcast:** Último endereço de uma sub-rede IPv4, usado para envio simultâneo a todos os hosts da rede.
+- **Cibersegurança:** Conjunto de ações e técnicas voltadas à proteção de sistemas, redes, programas e dados contra ataques.
+- **Cliente-Servidor / P2P (*Peer-to-Peer*):** Arquiteturas de rede centralizada (servidor atende clientes) vs. descentralizada (nós atuam como clientes e servidores simultaneamente).
+- **Cracker:** Indivíduo que viola sistemas com intenção maliciosa ou criminosa.
+- **CVE / CVSS:** Catálogo público de vulnerabilidades (*Common Vulnerabilities and Exposures*) e sistema de pontuação de gravidade de 0 a 10 (*Common Vulnerability Scoring System*).
+- **Data Breach / Cryptojacking:** Vazamento de dados sensíveis; uso não autorizado do dispositivo da vítima para minerar criptomoedas.
+- **Deep Web / Dark Web / Surface Web:** Camadas da internet segundo a indexação por buscadores (*Surface* = indexada; *Deep/Dark* = não indexada).
+- **DHCP (*Dynamic Host Configuration Protocol*):** Protocolo que atribui endereços IPv4 automaticamente em uma rede.
+- **Digital Forensics (Perícia Digital):** Análise de rastros e evidências após um incidente cibernético.
+- **Disaster Recovery:** Estratégia para restabelecer sistemas e reduzir o tempo de parada (*downtime*) após um incidente.
+- **DNS Leak Test:** Ferramenta web usada para conferir o IP público e servidores DNS expostos durante a navegação.
+- **DoS (*Denial of Service*):** Ataque de negação de serviço que sobrecarrega um servidor até torná-lo indisponível.
+- **Drivers / Task Scheduling:** Softwares que integram hardware ao SO; agendamento de tarefas no processador.
+- **GRUB:** Gerenciador de inicialização (*bootloader*) usado pelo Linux no boot.
+- **GUI (*Graphical User Interface*) / CLI:** Interface gráfica vs. interface de linha de comando.
+- **Hacking / Ethical Hacking:** Exploração técnica de sistemas; quando realizada com contrato e consentimento para correção de falhas, chama-se *Ethical Hacking*.
+- **Host:** Computador/sistema físico principal que hospeda máquinas virtuais.
+- **Indexação:** Processo de catalogação de páginas web por motores de busca como Google e Bing.
+- **ISP (*Internet Service Provider*):** Provedor de acesso à internet.
+- **Kali Linux:** Distribuição Linux especializada em *pentest*, análise de redes e perícia digital.
+- **LAN / MAN / WAN / SAN / VLAN:** Tipos de rede por alcance/função (local, metropolitana, longa distância, armazenamento, LAN virtual).
+- **Manual Proxy Setup:** Configuração manual de IP e porta de proxy diretamente no sistema operacional.
+- **Máscara de Rede / CIDR:** Valor que separa a porção de rede da porção de host em um endereço IP.
+- **MFA (*Multi-Factor Authentication*):** Autenticação em múltiplas camadas (ex.: senha + código no celular).
+- **Nmap / Wireshark / Metasploit / Aircrack-ng:** Ferramentas clássicas de segurança presentes no Kali Linux.
+- **Nó / Link:** Equipamento conectado à rede e o meio de transmissão (cabo Ethernet ou Wi-Fi).
+- **Nó de entrada / Nó de saída (*Tor Nodes*):** Pontos da rede Tor que encaminham o tráfego em camadas criptografadas.
+- **Octeto:** Bloco de 8 bits (1 byte) que compõe cada parte de um endereço IPv4 (`0` a `255`).
+- **Open Source:** Modelo de software com código-fonte aberto para modificação e redistribuição sem royalties.
+- **Modelo OSI / TCP/IP:** Modelos de referência em camadas (7 camadas no OSI; 4 camadas no TCP/IP).
+- **Patch:** Atualização corretiva lançada para corrigir falhas ou vulnerabilidades.
+- **Pendrive bootável (*Live USB*):** Mídia USB preparada para iniciar um SO sem instalá-lo no disco interno.
+- **Phishing:** Técnica de fraude (e-mail/mensagem) para enganar usuários e roubar credenciais.
+- **Porta Lógica:** Número que identifica um protocolo/serviço específico (ex.: 80 HTTP, 443 HTTPS, 20/21 FTP).
+- **Princípio do Privilégio Mínimo:** Conceder ao usuário apenas as permissões estritamente necessárias para sua função.
+- **Protocolo de Rede:** Conjunto de normas que padroniza a comunicação entre dispositivos.
+- **Proxy:** Servidor intermediário que executa requisições em nome do cliente, ocultando seu IP.
+- **Ransomware:** Malware que criptografa arquivos da vítima e exige pagamento de resgate.
+- **Red Team / Blue Team / Purple Team:** Equipes de segurança ofensiva, defensiva e integração colaborativa entre ambas.
+- **Rede de Computadores:** Conjunto de dispositivos interconectados para troca de dados e recursos.
+- **Rede Onion / Freenet / I2P:** Redes descentralizadas voltadas à privacidade fora da web indexada.
+- **Shoulder Surfing:** Observação direta da tela/teclado de alguém para capturar senhas ou dados.
+- **Sistema legado / Sistema Operacional (SO):** Software/SO antigo ainda mantido em operação sem suporte; software base entre usuário e hardware.
+- **Tails Linux:** Distribuição Linux *live* voltada ao anonimato via Tor sem deixar rastros locais.
+- **Topologia de Rede:** Forma de organização física/lógica dos nós (Barramento, Anel, Estrela, Malha).
+- **Tor Browser:** Navegador *open source* baseado no Firefox para acessar a rede Tor.
+- **Unix:** Sistema operacional criado em 1969, precursor histórico do Linux.
+- **Virtualização:** Execução isolada de sistemas operacionais sobre outro sistema físico.
+- **VPN (*Virtual Private Network*):** Rede privada virtual que cria um túnel criptografado para proteger o tráfego.
+- **Windscribe:** Serviço/cliente de VPN utilizado na prática para mascarar IP e criptografar a navegação.
+- **XSS / SQL Injection:** Ataques de injeção de código JavaScript ou comandos SQL em aplicações sem validação adequada.

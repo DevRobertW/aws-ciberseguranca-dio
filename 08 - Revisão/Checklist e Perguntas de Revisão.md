@@ -17,6 +17,10 @@ Use este checklist para autoavaliação periódica antes de avançar para os mó
 - [ ] Consigo acessar servidores via `ssh`, inspecionar logs em `systemctl status sshd` e gerenciar `/etc/ssh/sshd_config` ([[Acesso Remoto via Linux (SSH)]], [[Liberando Acesso Remoto do Usuário Root]]).
 - [ ] Sei ler blocos de permissão `rwx` (dono, grupo, outros), alterar posse com `chown` e configurar permissões com `chmod` numérico (`750`, `744`, `777`) e simbólico (`+x`/`-x`) ([[Conhecendo o Sistema de Permissões]], [[Alterando Permissões de Diretórios e Arquivos]], [[Entendendo Permissões de Execução para Scripts]]).
 - [ ] Consigo escrever um Shell Script com `#!/bin/bash`, senha criptografada via `openssl` e executar com `chmod +x` ([[Shell Script - Criando Usuários em Lote]]).
+- [ ] Sei diferenciar *Hacker* vs. *Cracker*, *White/Black/Grey Hat* e *Red/Blue/Purple Team* ([[O que é Hacking]], [[Blue Team vs Red Team]]).
+- [ ] Reconheço as principais ameaças (*Phishing*, *Ransomware*, *XSS*, *SQL Injection*, *Cryptojacking*) e boas práticas (*Privilégio Mínimo*, *MFA*, *Backup*) ([[Principais Tipos de Ameaças]], [[Boas Práticas em Cibersegurança]]).
+- [ ] Entendo os modelos **OSI (7 camadas)** e **TCP/IP (4 camadas)**, portas comuns e estrutura de **IPv4/IPv6** ([[Protocolos de Redes de Computadores]], [[Endereços de IP]]).
+- [ ] Sei diferenciar **VPN**, **Proxy** e **Rede Tor**, além de configurar VMs no **VirtualBox** com **Kali Linux** e **Tails Linux** ([[Privacidade com Proxy e VPN]], [[Instalando o Kali Linux no VirtualBox]], [[Instalando o Tails Linux no VirtualBox]]).
 
 ## Simulado Rápido de Revisão (Sem Consultar)
 1. Qual é a diferença entre `usermod -G GRP_VEN mariana` e `gpasswd -d mariana sudo`?

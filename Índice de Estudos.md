@@ -47,8 +47,40 @@ Bem-vindo ao seu cofre de estudos estruturado exatamente conforme a trilha ofici
 
 ---
 
-## Módulo 03 — Fundamentos de Cibersegurança: Ameaças, Redes, Kali Linux e Anonimato *(4 atividades)*
-- [[Módulo 03 - Fundamentos de Cibersegurança (Aguardando Aulas)]]
+## Módulo 03 — Fundamentos de Cibersegurança: Ameaças, Redes, Kali Linux e Anonimato *(4 cursos / 25 aulas)*
+
+### Curso 1: Princípios da Cibersegurança
+1. [[Introdução - Princípios da Cibersegurança]]
+2. [[Cibersegurança - O que é]]
+3. [[O que é Hacking]]
+4. [[Principais Tipos de Ameaças]]
+5. [[Boas Práticas em Cibersegurança]]
+6. [[Blue Team vs Red Team]]
+
+### Curso 2: Conceitos e Práticas de Sistemas Operacionais e Máquinas Virtuais
+1. [[Introdução - Sistemas Operacionais e VMs]]
+2. [[Conceitos Base sobre Sistemas Operacionais]]
+3. [[Windows]]
+4. [[SOs Baseados em Linux]]
+5. [[Instalando o VirtualBox]]
+6. [[Instalando o Windows XP no VirtualBox]]
+7. [[Instalando o Windows 10 no VirtualBox]]
+8. [[Instalando o Kali Linux no VirtualBox]]
+
+### Curso 3: Fundamentos de Redes de Computadores
+1. [[Introdução - Fundamentos de Redes]]
+2. [[Conceitos de Redes de Computadores]]
+3. [[Protocolos de Redes de Computadores]]
+4. [[Endereços de IP]]
+5. [[Privacidade com Proxy e VPN]]
+
+### Curso 4: Introdução à Deep Web e Anonimato
+1. [[Introdução - Deep Web e Anonimato]]
+2. [[Dark Web ou Deep Web - O que é]]
+3. [[Navegando na Deep Web com Tor Browser]]
+4. [[Instalando o Tails Linux no VirtualBox]]
+5. [[Navegação Anônima com VPN]]
+6. [[Navegação Anônima com Proxy]]
 
 ---
 

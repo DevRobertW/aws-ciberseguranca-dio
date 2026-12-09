@@ -36,6 +36,12 @@ AWS - Cibersegurança/
 - **Manipulando Arquivos no Linux:** terminal e prompt (`$` vs. `#`), ajuda (`--help`, `man`, `help`, `ls -lha`), criação e exclusão de diretórios/arquivos (`mkdir`, `rmdir`, `rm -rf`), busca (`find`), filtros (`| more`, `*`, `?`, `[ ]`, `^`), editores (`vi`, `nano`, `cat`) e auditoria de histórico (`history`, `grep`, `HISTTIMEFORMAT`, `.bashrc`).
 - **Gerenciando Usuários no Linux:** privilégios com `sudo` e `/etc/sudoers`, `root` e `su`, ciclo de vida de usuários (`useradd`, `usermod`, `userdel`, `chsh`, `passwd -e`, `/etc/passwd`), grupos (`groupadd`, `groupdel`, `gpasswd -d`, `/etc/group`), permissões (`rwx`, `chown`, `chmod` numérico e simbólico `+x`/`-x`) e automação com Shell Script em lote (`#!/bin/bash`, `openssl passwd -crypt`).
 
+### Módulo 03 — Fundamentos de Cibersegurança *(25 aulas estruturadas)*
+- **Princípios da Cibersegurança:** conceito de cibersegurança (CISA), pilares, Hacking/Ethical Hacking (*White/Black/Grey Hat*), ameaças (*Phishing*, *Ransomware*, *XSS*, *SQL Injection*, *Cryptojacking*), boas práticas (*Privilégio Mínimo*, *MFA*, *Backup*) e *Red/Blue/Purple Team*.
+- **Sistemas Operacionais e Máquinas Virtuais:** fundamentos de SO (*Kernel*, *Shell*, *Drivers*), Windows, Linux (*Unix*, *Open Source*, *CVE/CVSS*) e laboratório no **VirtualBox** (Windows XP, Windows 10 e **Kali Linux**).
+- **Fundamentos de Redes de Computadores:** nós, links, arquiteturas (*Cliente-Servidor* vs. *P2P*), topologias, tipos de rede (LAN/MAN/WAN/SAN/VLAN), modelos **OSI** e **TCP/IP**, portas, **IPv4/IPv6** e privacidade com **Proxy** e **VPN**.
+- **Introdução à Deep Web e Anonimato:** *Surface Web* vs. *Deep/Dark Web*, **Tor Browser**, **Tails Linux**, **VPN** (Windscribe) e **Proxy**.
+
 ### Demais Módulos e Apoio
 - **Módulos 01 e 03 a 07:** pastas e notas de índice preparadas para receber as próximas aulas da trilha.
 - **08 - Revisão:** [Guia de Revisão - Comandos Linux Essenciais.md](08%20-%20Revis%C3%A3o/Guia%20de%20Revis%C3%A3o%20-%20Comandos%20Linux%20Essenciais.md) e [Checklist e Perguntas de Revisão.md](08%20-%20Revis%C3%A3o/Checklist%20e%20Perguntas%20de%20Revis%C3%A3o.md).
